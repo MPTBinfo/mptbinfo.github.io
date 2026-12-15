@@ -236,7 +236,7 @@
     <div class="sectionhead"><div><div class="kicker">11 · Project reference library</div><h2>Maps, GIS and official updates</h2><p class="lead">Reference data can be reviewed or downloaded below. Only approved and technically verified data should be used for engineering, navigation or formal land due diligence.</p></div></div>
     <div class="grid2">
       <div class="panel">
-        <div class="download"><div><strong>Working route GIS · GeoJSON</strong><small>Waterway and road-transfer geometry; use as indicative reference only.</small></div><a href="/BargiCruise-Arthmitra/data/route.geojson" download>Download GeoJSON ↓</a></div>
+        <div class="download"><div><strong>Working route GIS · GeoJSON</strong><small>Waterway and road-transfer geometry; use as indicative reference only.</small></div><a href="/Maikal–Sarhi/data/route.geojson" download>Download GeoJSON ↓</a></div>
         <div class="download"><div><strong>Google Earth route pack · KMZ</strong><small>Existing cinematic route reference file in the project repository.</small></div><a href="https://raw.githubusercontent.com/MPTBinfo/mptbinfo.github.io/main/BargiCruise-Arthmitra/documents/Narmada_Cruise_Google_Earth_Cinematic.kmz" target="_blank" rel="noopener">Open KMZ ↗</a></div>
         <div class="download"><div><strong>EOI publication & corrigenda</strong><small>Formal EOI document and amendments, when published.</small></div><a href="https://www.mptenders.gov.in/" target="_blank" rel="noopener">Open portal ↗</a></div>
         <div class="download"><div><strong>Tourism Board website</strong><small>Official MPTB notices and project updates.</small></div><a href="https://www.tourism.mp.gov.in/" target="_blank" rel="noopener">Open website ↗</a></div>
@@ -285,7 +285,7 @@
   marker(22.6475556,80.3367778,'Proposed Tintni / Zilahri Ghat landing','EOI coordinate: 22.647556, 80.336778 · confirm exact landing point','landing');
   marker(22.6595,80.3311,'Existing GIS road/water route junction','Working linework point; differs from EOI landing coordinate','waypoint');
   marker(22.407100,80.6605639,'MPT Jungle Resort, Sarhi','22.407100, 80.660564 · 16 existing room keys','asset');
-  fetch('/BargiCruise-Arthmitra/data/route.geojson').then(function(r){if(!r.ok)throw new Error('GIS layer unavailable');return r.json();}).then(function(gj){
+  fetch('/Maikal–Sarhi/data/route.geojson').then(function(r){if(!r.ok)throw new Error('GIS layer unavailable');return r.json();}).then(function(gj){
     var bounds=[];
     (gj.features||[]).forEach(function(f){
       var mode=(f.properties&&f.properties.mode)||'water';
