@@ -1,6 +1,6 @@
 # Maikal–Sarhi Tourism Circuit — EOI Project Information Portal
 
-**Public URL:** https://mptb.in/BargiCruise-Arthmitra  
+**Public URL:** https://mptb.in/Maikal–Sarhi  
 **Cloudflare Worker:** `narmada-cruise-atlas`  
 **Preview URL:** https://41b28199-narmada-cruise-atlas.mptb.workers.dev  
 **workers.dev URL:** https://narmada-cruise-atlas.mptb.workers.dev
@@ -27,4 +27,4 @@ The uploaded MPTB draft EOI dated 14 December 2026, including its asset schedule
 - `documents/Narmada_Cruise_Google_Earth_Cinematic.kmz` — Google Earth reference pack
 
 ## Deployment
-The Worker serves the page at `/BargiCruise-Arthmitra` and GeoJSON at `/BargiCruise-Arthmitra/data/route.geojson`. Cloudflare route pattern: `mptb.in/BargiCruise-Arthmitra*`.
+The Worker serves the page at `/BargiCruise-Arthmitra` and GeoJSON at `/BargiCruise-Arthmitra/data/route.geojson`. Cloudflare route pattern: `mptb.in/Maikal%E2%80%93Sarhi*`.
