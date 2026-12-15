@@ -4,7 +4,7 @@ const BASE = "/BargiCruise-Arthmitra";
 export default {
   async fetch(request) {
     const url = new URL(request.url);
-    const path = url.pathname.replace(/\\/+$/, "") || "/";
+    const path = url.pathname.endsWith("/") ? url.pathname.slice(0, -1) : url.pathname;
     if (path === "/health" || path === BASE + "/health") {
       return new Response(JSON.stringify({ ok: true, service: "narmada-cruise-atlas", version: "2.0", mode: "eoi-project-information-portal" }), {
         headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" }
