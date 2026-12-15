@@ -1,17 +1,30 @@
-# Narmada Cruise Circuit — Interactive Atlas
+# Maikal–Sarhi Tourism Circuit — EOI Project Information Portal
 
-**Published URL:** https://mptb.in/BargiCruise-Arthmitra
+**Public URL:** https://mptb.in/BargiCruise-Arthmitra  
+**Cloudflare Worker:** `narmada-cruise-atlas`  
+**Preview URL:** https://41b28199-narmada-cruise-atlas.mptb.workers.dev  
+**workers.dev URL:** https://narmada-cruise-atlas.mptb.workers.dev
 
-**Cloudflare Worker:** `narmada-cruise-atlas` in the Cloudflare account managing `mptb.in`.
+## Purpose
+The page is an EOI-oriented project information portal for the proposed Maikal–Sarhi Tourism Circuit (Bargi–Kanha). It replaces the earlier meeting/presentation briefing with public-facing project information: asset register, coordinates, route GIS, indicative hydrographic information status, scope of proposals, investment models, regulatory requirements, applicant information and official contact details.
 
-**Backup URL:** https://narmada-cruise-atlas.mptb.workers.dev
+## Data and limitations
+- `data/route.geojson` is an existing working GIS line layer containing two waterway segments and one road-transfer segment.
+- The route linework is not a certified navigation channel, bathymetric chart or hydrographic sounding database.
+- The EOI draft states approximately 67 km by water and 63 km by road. The working GIS linework calculates approximately 71.1 km by water and 57.8 km by road. These differences must be reconciled before final EOI/RFP publication.
+- The working GIS Tintni route point differs by approximately 1.45 km from the EOI draft's stated Tintni coordinate.
+- Bathymetric soundings, depth contours, shoals, obstructions, safe draft and other hydrographic layers are not contained in the uploaded EOI draft / current GeoJSON. Add only after receipt and technical verification by the competent authority.
+- Asset coordinates are EOI references. They do not depict authenticated cadastral boundaries or establish title, possession or allotment.
+
+## Main source
+The uploaded MPTB draft EOI dated 14 December 2026, including its asset schedule, project scope, regulatory framework, project phases and Annexure B route / land-map references. Formal EOI dates remain "to be notified" until publication on the GoMP e-Procurement Portal.
+
+## Files
+- `index.html` — page source
+- `worker.js` — deployed self-contained Worker source
+- `data/route.geojson` — working route geometry
+- `route-data.js` — earlier route visualisation source
+- `documents/Narmada_Cruise_Google_Earth_Cinematic.kmz` — Google Earth reference pack
 
 ## Deployment
-
-The public meeting atlas is deployed as a self-contained Cloudflare Worker. `worker.js` is the deployed source retrieved from the Cloudflare API, including HTML, CSS, JavaScript, SVG map and route-animation logic. The route `mptb.in/BargiCruise-Arthmitra*` forwards only this requested path; the other existing domain routes remain unchanged.
-
-## Scope
-
-This is an interactive simplified geographic route atlas, not a satellite map or verified nautical navigation dataset. Route indications: water 71.1 km, road 57.8 km; final alignment and length must be technically verified. The separate larger Next.js source package with PDFs and graphics has not been deployed to this Worker.
-
-Meeting project: Proposed Narmada Cruise Circuit, Jabalpur / Bargi – Payli – Tintni – Sarhi / Kanha, 05 November 2026, Madhya Pradesh Tourism Board.
+The Worker serves the page at `/BargiCruise-Arthmitra` and GeoJSON at `/BargiCruise-Arthmitra/data/route.geojson`. Cloudflare route pattern: `mptb.in/BargiCruise-Arthmitra*`.
