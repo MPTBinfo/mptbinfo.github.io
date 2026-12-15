@@ -15,6 +15,12 @@
 @media(max-width:980px){.nav{gap:0}.nav a{font-size:11px;padding:7px}.stats{grid-template-columns:repeat(2,1fr)}.grid4{grid-template-columns:repeat(2,1fr)}.maplayout{grid-template-columns:1fr}.mapfacts{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){.headinner{padding:11px 15px;display:block}.identity{margin-bottom:9px}.nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.nav a{white-space:nowrap}.heroinner{padding:54px 18px 72px}.hero h1{font-size:40px}.hero p{font-size:15px}.wrap{padding:0 15px 55px}.stats{gap:8px}.stat{padding:14px}.stat strong{font-size:24px}.section{margin-top:48px}.sectionhead{display:block}.grid2,.grid3,.twocol,.contact{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,1fr)}.panel,.card{padding:17px}.mapframe,#routeMap{min-height:420px;height:420px}.mapfacts{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.download{align-items:flex-start;flex-direction:column}.contact{padding:20px}}
 @media print{header,.actions,.copybtn,.mapfoot,.footer{display:none!important}body{background:white}.hero{background:#fff;color:#111}.hero p{color:#444}.wrap{max-width:none}.stat,.card,.panel{box-shadow:none;break-inside:avoid}}
+
+/* Property photography and survey reference additions */
+.photo-grid img{display:block;background:#eef1f2}
+.photo-grid figure{min-width:0}
+details.panel summary{list-style-position:inside}
+details.panel[open] summary{margin-bottom:10px}
 </style>
 </head>
 <body>
@@ -26,7 +32,7 @@
       <div><strong>MADHYA PRADESH TOURISM BOARD</strong><small>Water Tourism · Project Information Portal</small></div>
     </div>
     <nav class="nav" aria-label="Main navigation">
-      <a href="#overview">Overview</a><a href="#route">Route & GIS</a><a href="#assets">Assets</a><a href="#hydro">Hydrography</a><a href="#scope">Scope</a><a href="#eoi">EOI Information</a><a class="navcta" href="#contact">Contact</a>
+      <a href="#overview">Overview</a><a href="#route">Route & GIS</a><a href="#assets">Assets</a><a href="#performance">Resort Performance</a><a href="#hydro">Hydrography</a><a href="#scope">Scope</a><a href="#eoi">EOI Information</a><a class="navcta" href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -68,7 +74,7 @@
   </section>
 
   <section class="section" id="route">
-    <div class="sectionhead"><div><div class="kicker">02 · Route, coordinates & GIS</div><h2>Explore the proposed Maikal–Sarhi alignment</h2><p class="lead">The map combines the EOI's stated asset/landing coordinates with the existing working GIS linework. Select a marker or line to inspect its reference information.</p></div></div>
+    <div class="sectionhead"><div><div class="kicker">02 · Route, coordinates & GIS</div><h2>Explore the proposed Maikal–Sarhi alignment</h2><p class="lead">The map displays the EOI's stated asset and landing coordinates alongside the existing working GIS linework. Select a marker or line to inspect its reference information.</p></div></div>
     <div class="maplayout">
       <div class="panel" style="padding:12px">
         <div class="mapframe">
@@ -78,12 +84,12 @@
         <div class="legend"><span><i class="blueLine"></i>Working waterway GIS line</span><span><i class="goldLine"></i>Working road-transfer line</span><span><i class="redDot"></i>EOI project locations</span></div>
       </div>
       <aside class="panel">
-        <div class="kicker">Route reference</div>
-        <h3 style="margin:5px 0 12px">Multimodal circuit</h3>
-        <div class="fact"><b>01 · MPT Maikal Resort → Payli</b><span>Working GIS segment: approximately 12.6 km by water</span></div>
-        <div class="fact"><b>02 · Payli → Tintni route point</b><span>Working GIS segment: approximately 58.5 km by water</span></div>
-        <div class="fact"><b>03 · Tintni route point → Sarhi</b><span>Working GIS road segment: approximately 57.8 km</span></div>
-        <div class="notice" style="margin-top:13px">Distance reconciliation required: the draft EOI states approximately 67 km by water and 63 km by road. The existing GIS layer calculates approximately 71.1 km by water and 57.8 km by road. The route point in the working GIS layer is also about 1.45 km from the EOI's stated Tintni coordinate. Confirm the final landing point and alignment before publication of the final EOI/RFP.</div>
+        <div class="kicker">Indicative circuit · EOI particulars</div>
+        <h3 style="margin:5px 0 12px">Bargi to Kanha, by water and road</h3>
+        <div class="fact"><b>01 · Maikal Resort → Tintni / Zilahri Ghat</b><span>Approximately 67 km by water · 4–4.5 hours</span></div>
+        <div class="fact"><b>02 · Tintni / Zilahri Ghat → Sarhi</b><span>Approximately 63 km by road · about 1.5 hours</span></div>
+        <div class="fact"><b>Indicative combined journey</b><span>Approximately 5.5–6 hours, including sightseeing stops and refreshments</span></div>
+        <div class="notice" style="margin-top:13px">The circuit distances and journey times above reproduce the project particulars stated in the EOI. The interactive GIS line is a location and route-reference layer. The WAPCOS hydrographic survey is a separate historical technical reference and does not replace current route approval, operational restrictions or vessel-specific safety assessment.</div>
       </aside>
     </div>
     <div class="section" style="margin-top:24px">
@@ -101,55 +107,167 @@
   </section>
 
   <section class="section" id="assets">
-    <div class="sectionhead"><div><div class="kicker">03 · Project assets & land information</div><h2>Two resort assets anchor the circuit</h2><p class="lead">Areas and asset particulars below are reproduced from the uploaded EOI draft. Availability, title, vesting, possession, boundaries and condition remain subject to verification and approval by the competent authority.</p></div></div>
+    <div class="sectionhead"><div><div class="kicker">03 · Project assets & land information</div><h2>Two existing MPT resort assets anchor the circuit</h2><p class="lead">The project brings together MPT Maikal Resort at Bargi and MPT Jungle Resort, Sarhi, in the Kanha tourism region. Asset particulars and site details below follow the EOI. Any lease, allotment or operation remains subject to the competent authority's approval and the applicable agreements.</p></div></div>
     <div class="grid2">
       <article class="card">
         <div class="assethead"><span class="tag">Node 01 · Bargi</span><span class="status">16 room keys</span></div>
-        <h3 style="font-size:21px;margin-top:12px">MPT Maikal Resort</h3><p>Located at Bargi, Jabalpur district, on the Narmada backwaters.</p>
+        <h3 style="font-size:21px;margin-top:12px">MPT Maikal Resort</h3>
+        <div class="photo-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 14px">
+          <figure style="margin:0"><a href="https://d31nz8gnrv0rol.cloudfront.net/mp-cms-images/3976326505.png" target="_blank" rel="noopener"><img src="https://d31nz8gnrv0rol.cloudfront.net/mp-cms-images/3976326505.png" alt="MPT Maikal Resort Bargi exterior" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px"></a><figcaption class="small muted" style="margin-top:5px">Resort exterior</figcaption></figure>
+          <figure style="margin:0"><a href="https://d31nz8gnrv0rol.cloudfront.net/mp-cms-images/3471042822.png" target="_blank" rel="noopener"><img src="https://d31nz8gnrv0rol.cloudfront.net/mp-cms-images/3471042822.png" alt="Bargi reservoir view from MPT Maikal Resort" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px"></a><figcaption class="small muted" style="margin-top:5px">Bargi reservoir view</figcaption></figure>
+        </div>
+        <p>Located at Bargi, Jabalpur district, on the Narmada backwaters. MPSTDC's property listing describes the resort's reservoir view, pure vegetarian restaurant and on-site boat club.</p>
         <div class="bigval">20,179.87 m²</div><p class="small">Total ground coverage stated in EOI</p>
         <div class="subgrid"><div class="mini"><b>3,057.66 m²</b><small>Built-up area</small></div><div class="mini"><b>16</b><small>Existing room keys</small></div><div class="mini"><b>Khasra 587</b><small>Part of Khasra No.</small></div></div>
-        <p class="small muted" style="margin-top:14px">The EOI states that the land is owned by NVDA and has been made available to the Tourism Department for tourism-centric activities. The draft also notes that the land record depicts the wider area as a water body, while part is not submerged and the resort lies on that land. The boundary and legal status require confirmation.</p>
+        <p class="small muted" style="margin-top:14px">The EOI states that the land is owned by NVDA and has been made available to the Tourism Department for tourism-centric activities. The stated khasra reference is part of Khasra No. 587. Final title, vesting, possession and demarcated boundaries are governed by the relevant records and competent-authority approvals.</p>
+        <p class="small" style="margin-top:10px"><a href="https://mpstdc.com/accommodation/Bargi/MPT-Maikal-Resort-Bargi" target="_blank" rel="noopener">View MPT Maikal Resort on the official MPSTDC website ↗</a></p>
       </article>
       <article class="card">
         <div class="assethead"><span class="tag">Node 03 · Sarhi / Kanha</span><span class="status">16 room keys</span></div>
-        <h3 style="font-size:21px;margin-top:12px">MPT Jungle Resort, Sarhi</h3><p>Located at Sarhi in the Kanha tourism region, Mandla district.</p>
+        <h3 style="font-size:21px;margin-top:12px">MPT Jungle Resort, Sarhi</h3>
+        <div class="photo-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 14px">
+          <figure style="margin:0"><a href="https://d31nz8gnrv0rol.cloudfront.net/mp-cms-images/392620652.png" target="_blank" rel="noopener"><img src="https://d31nz8gnrv0rol.cloudfront.net/mp-cms-images/392620652.png" alt="MPT Jungle Resort Sarhi wooden cottages" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px"></a><figcaption class="small muted" style="margin-top:5px">Resort cottages</figcaption></figure>
+          <figure style="margin:0"><a href="https://d31nz8gnrv0rol.cloudfront.net/mp-cms-images/2782335464.png" target="_blank" rel="noopener"><img src="https://d31nz8gnrv0rol.cloudfront.net/mp-cms-images/2782335464.png" alt="Guest room at MPT Jungle Resort Sarhi" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px"></a><figcaption class="small muted" style="margin-top:5px">Guest room</figcaption></figure>
+        </div>
+        <p>Located near the Sarhi gate of Kanha National Park in Mandla district. The Madhya Pradesh Tourism destination guide describes 16 AC rooms, an interpretation centre and indoor games, with restaurant, parking and swimming pool facilities.</p>
         <div class="bigval">19,500 m²</div><p class="small">Total ground coverage stated in EOI · 1.95 ha total area</p>
         <div class="subgrid"><div class="mini"><b>1,684.50 m²</b><small>Built-up area</small></div><div class="mini"><b>16</b><small>Existing room keys</small></div><div class="mini"><b>165/1, 214, 215</b><small>Khasra numbers</small></div></div>
-        <p class="small muted" style="margin-top:14px">Any resort expansion, cottages, tents or visitor activity must be assessed against land-use status, applicable building norms, Kanha Eco-Sensitive Zone requirements, forest/environmental restrictions and competent approvals.</p>
+        <p class="small muted" style="margin-top:14px">Any resort expansion, cottages, tents or visitor activity must be assessed against land-use status, applicable building norms, Kanha Eco-Sensitive Zone requirements, forest/environmental restrictions, carrying capacity and competent approvals.</p>
+        <p class="small" style="margin-top:10px"><a href="https://www.mptourism.com/pdf/Discovering-MP-Final-Book.pdf#page=168" target="_blank" rel="noopener">View MPT Jungle Resort, Sarhi in the official Madhya Pradesh Tourism guide ↗</a></p>
       </article>
     </div>
-    <div class="notice blue" style="margin-top:14px">Cadastral/khasra maps are included in the EOI draft annexures. The website's coordinate pins do not represent surveyed cadastral boundaries. Use the authenticated revenue records and certified demarcation for land due diligence.</div>
+    <div class="notice blue" style="margin-top:14px">The EOI includes the resort khasra references and cadastral map sheets. The website's coordinate pins do not represent surveyed cadastral boundaries. Use authenticated revenue records and certified demarcation for land due diligence. Photographs shown above are from MPSTDC's published property gallery and are illustrative property references.</div>
+  </section>
+
+  <section class="section" id="performance">
+    <div class="sectionhead"><div><div class="kicker">04 · Historical operating performance</div><h2>Occupancy and average room rate</h2><p class="lead">Five-year historical operating indicators for the two identified resort assets, as set out in the EOI.</p></div><span class="status">FY 2021–22 to FY 2025–26</span></div>
+    <div class="grid2">
+      <article class="card">
+        <h3>MPT Maikal Resort, Bargi</h3><p class="small muted">Historical occupancy and average room rate (ARR)</p>
+        <div class="tablewrap" style="margin-top:12px"><table style="min-width:420px"><thead><tr><th>Financial year</th><th>Occupancy</th><th>ARR (₹)</th></tr></thead><tbody>
+          <tr><td>2021–22</td><td>25%</td><td>3,752</td></tr>
+          <tr><td>2022–23</td><td>25%</td><td>4,360</td></tr>
+          <tr><td>2023–24</td><td>26%</td><td>4,637</td></tr>
+          <tr><td>2024–25</td><td>30%</td><td>4,293</td></tr>
+          <tr><td>2025–26</td><td>30%</td><td>4,607</td></tr>
+          <tr style="font-weight:800;background:#fbf4f7"><td>Average</td><td>27%</td><td>4,330</td></tr>
+        </tbody></table></div>
+      </article>
+      <article class="card">
+        <h3>MPT Jungle Resort, Sarhi</h3><p class="small muted">Historical occupancy and average room rate (ARR)</p>
+        <div class="tablewrap" style="margin-top:12px"><table style="min-width:420px"><thead><tr><th>Financial year</th><th>Occupancy</th><th>ARR (₹)</th></tr></thead><tbody>
+          <tr><td>2021–22</td><td>40%</td><td>4,682</td></tr>
+          <tr><td>2022–23</td><td>49%</td><td>5,207</td></tr>
+          <tr><td>2023–24</td><td>48%</td><td>5,386</td></tr>
+          <tr><td>2024–25</td><td>44%</td><td>5,676</td></tr>
+          <tr><td>2025–26</td><td>44%</td><td>5,942</td></tr>
+          <tr style="font-weight:800;background:#fbf4f7"><td>Average</td><td>45%</td><td>5,379</td></tr>
+        </tbody></table></div>
+      </article>
+    </div>
+    <p class="small muted" style="margin-top:12px">These are historical operating indicators reproduced from the EOI, not forecasts, assured occupancy levels or guaranteed future revenues. Sarhi's historical operating figures are identified in the EOI as subject to verification.</p>
   </section>
 
   <section class="section" id="hydro">
-    <div class="sectionhead"><div><div class="kicker">04 · Hydrographic & navigation information</div><h2>Hydrographic data room</h2><p class="lead">The portal separates available route references from the hydrographic and navigational survey information that must be technically verified before vessel deployment.</p></div></div>
-    <div class="twocol">
+    <div class="sectionhead"><div><div class="kicker">05 · Hydrographic survey & navigation reference</div><h2>WAPCOS hydrographic survey of Bargi reservoir</h2><p class="lead">MPTB commissioned WAPCOS Limited, a Government of India undertaking, to undertake a hydrographic survey for development of inland water navigation and inland water terminals in Bargi Dam reservoir. The report records the survey period as 30 August to 15 October 2018.</p></div><span class="status">Historical technical reference · 2018</span></div>
+    <div class="grid4">
+      <div class="stat"><label>Survey coverage</label><strong>~80 km</strong><small>Maikal Resort towards Mandla</small></div>
+      <div class="stat"><label>Survey line spacing</label><strong>50 m</strong><small>Hydrographic survey run lines</small></div>
+      <div class="stat"><label>Depth sections</label><strong>16</strong><small>Sixteen consecutive 5 km stretches</small></div>
+      <div class="stat"><label>Benchmarks</label><strong>10</strong><small>Control benchmarks along the survey corridor</small></div>
+    </div>
+    <div class="grid2" style="margin-top:15px">
       <article class="card">
-        <span class="tag">Available in current project material</span><h3 style="margin-top:13px">Route and location references</h3>
+        <span class="tag">Survey methodology</span><h3 style="margin-top:12px">Data acquisition and positioning</h3>
         <ul class="listcheck">
-          <li>Two cruise-route map sheets (Part A and Part B) are included in the EOI draft's annexures.</li>
-          <li>Existing working GIS linework for Maikal–Payli–Tintni and Tintni–Sarhi.</li>
-          <li>EOI coordinates for MPT Maikal Resort, proposed Tintni landing and MPT Jungle Resort, Sarhi.</li>
-          <li>Indicative route distances and journey times, subject to reconciliation and field verification.</li>
+          <li>WAPCOS carried out the survey between 30 August and 15 October 2018.</li>
+          <li>Single-beam echo sounder ODOM Hydrotrac, 210 kHz, used for depth measurement.</li>
+          <li>Trimble DGPS / GNSS positioning and HYPACK hydrographic survey software used for data logging and processing.</li>
+          <li>Survey lines were spaced at approximately 50 metres, with depth and position observations continuously logged.</li>
+          <li>Depths and chart information were referenced to Mean Sea Level (MSL) in the survey area.</li>
         </ul>
       </article>
       <article class="card">
-        <span class="tag">Not supplied as verified data</span><h3 style="margin-top:13px">Bathymetry / hydrographic survey</h3>
-        <ul class="listcheck">
-          <li>Georeferenced depth soundings and bathymetric contours / isobaths.</li>
-          <li>Shallow patches, shoals, submerged obstructions and navigational hazards.</li>
-          <li>Reservoir-level variation, seasonal navigability and operational windows.</li>
-          <li>Channel width, safe draft, under-keel clearance, vessel limits and chart datum.</li>
-          <li>Jetty approach depth, bed profile, mooring and landing condition surveys.</li>
-        </ul>
+        <span class="tag">Survey-period reservoir levels</span><h3 style="margin-top:12px">Reference elevations recorded by WAPCOS</h3>
+        <div class="grid2" style="margin-top:12px">
+          <div class="fact"><b>422.60 m</b><span>Observed dam water level during the survey</span></div>
+          <div class="fact"><b>403.60 m</b><span>Minimum Draw Down Level (MDDL) stated in the report</span></div>
+        </div>
+        <p class="small muted" style="margin-top:12px">These are report-period reference elevations, not present reservoir levels. Depth availability changes with reservoir levels, sedimentation, channel conditions and dam operations.</p>
       </article>
     </div>
-    <div class="notice" style="margin-top:14px"><strong>Important:</strong> The uploaded EOI draft and current GIS route linework do not provide a verified bathymetric sounding database or depth-contour chart. The interactive map is a route-location reference only. It must not be used for navigation, vessel design, draft assessment or safety decisions. Verified WAPCOS / competent-authority hydrographic information should be added here once received and cleared for publication.</div>
-    <div class="grid3" style="margin-top:15px">
-      <article class="card"><div class="cardicon">⌁</div><h3>Hydrographic survey layer</h3><p>Planned data layer: soundings, depth contours, shallow zones, obstructions and survey metadata.</p></article>
-      <article class="card"><div class="cardicon">⌖</div><h3>Navigation & route layer</h3><p>Working route geometry, landing points, mooring locations, restricted stretches and safety references after verification.</p></article>
-      <article class="card"><div class="cardicon">◷</div><h3>Seasonal operating layer</h3><p>Reservoir-level bands, seasonal access windows, dam-operation notices and weather-related restrictions.</p></article>
+    <div class="section" style="margin-top:24px">
+      <div class="sectionhead"><div><div class="kicker">Bathymetric summary</div><h2 style="font-size:23px">Observed sounding depth by 5 km stretch</h2><p class="lead">Minimum, maximum and average sounding depths reproduced from the WAPCOS report's Section 5 (survey-period values, metres).</p></div></div>
+      <div class="tablewrap">
+        <table style="min-width:600px"><thead><tr><th>Stretch / chainage</th><th>Minimum (m)</th><th>Maximum (m)</th><th>Average (m)</th></tr></thead><tbody>
+          <tr><td>00–05 km</td><td>1.4</td><td>49.2</td><td>25.30</td></tr>
+          <tr><td>05–10 km</td><td>16.9</td><td>47.0</td><td>31.95</td></tr>
+          <tr><td>10–15 km</td><td>13.1</td><td>46.0</td><td>29.55</td></tr>
+          <tr><td>15–20 km</td><td>12.1</td><td>44.3</td><td>28.20</td></tr>
+          <tr><td>20–25 km</td><td>7.8</td><td>42.3</td><td>25.05</td></tr>
+          <tr><td>25–30 km</td><td>7.3</td><td>39.5</td><td>23.40</td></tr>
+          <tr><td>30–35 km</td><td>3.5</td><td>37.1</td><td>20.30</td></tr>
+          <tr><td>35–40 km</td><td>2.1</td><td>35.2</td><td>18.65</td></tr>
+          <tr><td>40–45 km</td><td>3.8</td><td>30.5</td><td>17.15</td></tr>
+          <tr><td>45–50 km</td><td>1.8</td><td>24.9</td><td>13.35</td></tr>
+          <tr><td>50–55 km</td><td>2.4</td><td>20.2</td><td>11.30</td></tr>
+          <tr><td>55–60 km</td><td>1.9</td><td>20.6</td><td>11.25</td></tr>
+          <tr><td>60–65 km</td><td>2.3</td><td>21.2</td><td>11.75</td></tr>
+          <tr><td>65–70 km</td><td>2.8</td><td>22.0</td><td>12.40</td></tr>
+          <tr><td>70–75 km</td><td>2.2</td><td>17.3</td><td>9.75</td></tr>
+          <tr><td>75–80 km</td><td>1.8</td><td>21.3</td><td>11.55</td></tr>
+        </tbody></table>
+      </div>
+      <div class="notice" style="margin-top:13px"><strong>Navigation and safety notice:</strong> These are historical soundings recorded during the 2018 survey at the reservoir level prevailing at that time. The survey report and layout drawings expressly state that the drawings are not to be used for navigation. The figures must not be treated as current water depths, minimum safe depth, under-keel clearance, approved channel limits or vessel draft clearance. Updated hydrographic survey, current reservoir-level data and approvals from the competent authorities are required before operational use.</div>
     </div>
+    <div class="section" style="margin-top:24px">
+      <div class="sectionhead"><div><div class="kicker">Survey control network</div><h2 style="font-size:23px">WAPCOS benchmark register</h2><p class="lead">Ten benchmark pillars were recorded along the surveyed corridor. Elevations are reported above MSL.</p></div></div>
+      <details class="panel">
+        <summary style="cursor:pointer;font-weight:800;color:var(--wine)">View all 10 benchmarks and coordinates</summary>
+        <div class="tablewrap" style="margin-top:12px"><table style="min-width:850px"><thead><tr><th>BM</th><th>Chainage (km)</th><th>Latitude</th><th>Longitude</th><th>Elevation above MSL (m)</th></tr></thead><tbody>
+          <tr><td>BM-01</td><td>0.150</td><td>22°57′06.6927″ N</td><td>79°56′23.0877″ E</td><td>429.009</td></tr>
+          <tr><td>BM-02</td><td>12.000</td><td>22°50′55.9015″ N</td><td>79°55′00.8072″ E</td><td>424.123</td></tr>
+          <tr><td>BM-03</td><td>23.500</td><td>22°48′14.3534″ N</td><td>79°59′40.5707″ E</td><td>425.762</td></tr>
+          <tr><td>BM-04</td><td>46.750</td><td>22°46′26.1755″ N</td><td>80°12′03.4011″ E</td><td>429.887</td></tr>
+          <tr><td>BM-05</td><td>62.330</td><td>22°44′41.7794″ N</td><td>80°16′48.1958″ E</td><td>429.160</td></tr>
+          <tr><td>BM-06</td><td>69.210</td><td>22°43′04.5612″ N</td><td>80°19′22.1443″ E</td><td>425.996</td></tr>
+          <tr><td>BM-07</td><td>0.000</td><td>22°55′30.5628″ N</td><td>79°54′10.9331″ E</td><td>427.535</td></tr>
+          <tr><td>BM-08</td><td>36.660</td><td>22°46′58.7317″ N</td><td>80°06′37.9274″ E</td><td>424.972</td></tr>
+          <tr><td>BM-09</td><td>55.510</td><td>22°47′49.4391″ N</td><td>80°15′49.8989″ E</td><td>426.035</td></tr>
+          <tr><td>BM-10</td><td>80.665</td><td>22°37′53.0751″ N</td><td>80°20′12.8096″ E</td><td>425.222</td></tr>
+        </tbody></table></div>
+      </details>
+    </div>
+    <div class="grid2" style="margin-top:24px">
+      <article class="card">
+        <span class="tag">Terminal references</span><h3 style="margin-top:12px">Locations shown in the survey material</h3>
+        <ul class="listcheck">
+          <li>Terminal 01 · Maikal Resort</li>
+          <li>Terminal 02 · Payli</li>
+          <li>Terminal 03 · Chiraidongari / Chirai Dongri</li>
+          <li>Terminal 04 · Surangdeori in the layout drawings</li>
+        </ul>
+        <p class="small muted" style="margin-top:12px">The WAPCOS report's proposed-terminal table lists Sahastra Dhara for Terminal 04, whereas the accompanying layout drawing labels Terminal 04 as Surangdeori. Both source labels are retained here; final site identification is to follow the competent authority's confirmation.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Navigation aid concepts</span><h3 style="margin-top:12px">Measures proposed in the report</h3>
+        <ul class="listcheck">
+          <li>LED lights with an indicated 3 km range on elevated platforms approximately 2 m above country boats.</li>
+          <li>Lighted FRP buoys with suitable day marks and moorings, with reference to IALA System A guidance for stable channel stretches.</li>
+          <li>Navigation operations to be restricted during high wind speeds and low visibility, as stated in the report.</li>
+        </ul>
+        <p class="small muted" style="margin-top:12px">These are proposals described in the WAPCOS report, not a statement that the aids have been installed or commissioned.</p>
+      </article>
+    </div>
+    <div class="panel" style="margin-top:15px">
+      <div class="kicker">Layout drawing index</div><h3 style="margin:5px 0 10px">Bargi Dam full layout · Part 1 and Part 2</h3>
+      <div class="grid2">
+        <div class="fact"><b>Part 1 · Maikal Resort to the Payli area</b><span>Shows Terminal 01 (Maikal Resort), Terminal 02 (Payli), mapped fishing zones, route alignment and benchmark references including BM-01, BM-02, BM-03, BM-07 and BM-08.</span></div>
+        <div class="fact"><b>Part 2 · Further reservoir stretch towards Mandla</b><span>Shows Terminal 03 (Chiraidongari), Terminal 04 (Surangdeori), mapped fishing zones, route alignment and benchmark references including BM-04, BM-05, BM-06, BM-09 and BM-10.</span></div>
+      </div>
+      <p class="small muted" style="margin-top:12px">The layout sheets are survey-reference drawings at 1:100,000 scale. They identify route and terminal reference points, fishing zones and survey control marks; they are not approved navigation charts.</p>
+    </div>
+    <div class="notice blue" style="margin-top:14px">WAPCOS recorded that the surveyed reservoir area was found suitable for navigation at the time of its 2018 survey and recommended further traffic, socio-economic and environmental studies, along with project financial and economic analysis. That historical conclusion is not a present-day operating clearance. Current use must comply with reservoir operations, updated technical studies, vessel certification, statutory permissions and directions of the competent authorities.</div>
   </section>
 
   <section class="section" id="scope">
