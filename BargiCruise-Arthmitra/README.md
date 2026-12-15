@@ -2,22 +2,29 @@
 
 **Public URL:** https://mptb.in/Maikal–Sarhi  
 **Cloudflare Worker:** `narmada-cruise-atlas`  
-**Preview URL:** https://41b28199-narmada-cruise-atlas.mptb.workers.dev  
 **workers.dev URL:** https://narmada-cruise-atlas.mptb.workers.dev
 
 ## Purpose
-The page is an EOI-oriented project information portal for the proposed Maikal–Sarhi Tourism Circuit (Bargi–Kanha). It replaces the earlier meeting/presentation briefing with public-facing project information: asset register, coordinates, route GIS, indicative hydrographic information status, scope of proposals, investment models, regulatory requirements, applicant information and official contact details.
+Public-facing project information portal for the Maikal–Sarhi Tourism Circuit (Bargi–Kanha), including resort asset particulars, official property photographs, historical resort operating performance, route coordinates, the WAPCOS hydrographic survey reference, terminal/layout information, project scope, commercial models, regulatory and safety framework, applicant information and official MPTB contact details.
 
-## Data and limitations
-- `data/route.geojson` is an existing working GIS line layer containing two waterway segments and one road-transfer segment.
-- The route linework is not a certified navigation channel, bathymetric chart or hydrographic sounding database.
-- The EOI draft states approximately 67 km by water and 63 km by road. The working GIS linework calculates approximately 71.1 km by water and 57.8 km by road. These differences must be reconciled before final EOI/RFP publication.
-- The working GIS Tintni route point differs by approximately 1.45 km from the EOI draft's stated Tintni coordinate.
-- Bathymetric soundings, depth contours, shoals, obstructions, safe draft and other hydrographic layers are not contained in the uploaded EOI draft / current GeoJSON. Add only after receipt and technical verification by the competent authority.
-- Asset coordinates are EOI references. They do not depict authenticated cadastral boundaries or establish title, possession or allotment.
+## Project particulars
+- Maikal Resort to the proposed Tintni / Zilahri Ghat landing: approximately 67 km by water and 4–4.5 hours.
+- Tintni / Zilahri Ghat to MPT Jungle Resort, Sarhi: approximately 63 km by road and 1.5 hours.
+- Indicative combined journey: approximately 5.5–6 hours, including sightseeing stops and refreshments.
+- Resort asset schedules, coordinates and five-year occupancy / ARR data are presented as stated in the EOI.
 
-## Main source
-The uploaded MPTB draft EOI dated 14 December 2026, including its asset schedule, project scope, regulatory framework, project phases and Annexure B route / land-map references. Formal EOI dates remain "to be notified" until publication on the GoMP e-Procurement Portal.
+## Hydrographic reference
+- WAPCOS Limited's final hydrographic survey report records a survey period of 30 August to 15 October 2018, covering approximately 80 km from Maikal Resort towards Mandla.
+- The report includes sixteen 5 km sounding sections, ten survey benchmarks, reservoir level references and proposed navigation aids.
+- The two layout drawings identify terminal references, fishing zones, route alignment and survey benchmarks.
+- All WAPCOS soundings are historical survey-period values. They are not current depths, a present navigation clearance, an approved channel, or vessel-specific safe draft. The report and drawings also state that the survey drawings are not to be used for navigation.
+- The WAPCOS report's terminal table names Sahastra Dhara for Terminal 04; the accompanying drawing labels Terminal 04 as Surangdeori. The portal retains both source labels and notes the difference.
+- The working GeoJSON remains an indicative location/route layer, not a certified navigation chart.
+
+## Property photographs
+Resort photographs are linked from the official MPSTDC property galleries:
+- MPT Maikal Resort, Bargi: https://mpstdc.com/accommodation/Bargi/MPT-Maikal-Resort-Bargi
+- MPT Jungle Resort, Sarhi: https://mpstdc.com/accommodation/Kanha/MPT-Jungle-Resort-Sarhi-Kanha
 
 ## Files
 - `index.html` — page source
@@ -26,5 +33,7 @@ The uploaded MPTB draft EOI dated 14 December 2026, including its asset schedule
 - `route-data.js` — earlier route visualisation source
 - `documents/Narmada_Cruise_Google_Earth_Cinematic.kmz` — Google Earth reference pack
 
-## Deployment
-The Worker serves the page at `/BargiCruise-Arthmitra` and GeoJSON at `/BargiCruise-Arthmitra/data/route.geojson`. Cloudflare route pattern: `mptb.in/Maikal%E2%80%93Sarhi*`.
+## Routing
+- New public route: `mptb.in/Maikal%E2%80%93Sarhi*`
+- Legacy route: `mptb.in/BargiCruise-Arthmitra*` redirects to the new route.
+- The MPTB homepage and other site routes are not changed.
